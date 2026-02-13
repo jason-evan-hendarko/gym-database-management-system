@@ -1,0 +1,2792 @@
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1301', TO_TIMESTAMP('2025-04-14 09:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1302', TO_TIMESTAMP('2025-04-14 07:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1303', TO_TIMESTAMP('2025-04-14 06:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1304', TO_TIMESTAMP('2025-04-14 09:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1305', TO_TIMESTAMP('2025-04-14 06:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1306', TO_TIMESTAMP('2025-04-14 07:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1307', TO_TIMESTAMP('2025-04-14 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', 'SCH443');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1308', TO_TIMESTAMP('2025-04-14 07:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1309', TO_TIMESTAMP('2025-04-14 08:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1310', TO_TIMESTAMP('2025-04-14 09:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1311', TO_TIMESTAMP('2025-04-14 07:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1312', TO_TIMESTAMP('2025-04-15 07:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1313', TO_TIMESTAMP('2025-04-15 08:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1314', TO_TIMESTAMP('2025-04-15 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', 'SCH444');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1315', TO_TIMESTAMP('2025-04-15 09:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1316', TO_TIMESTAMP('2025-04-15 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH448');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1317', TO_TIMESTAMP('2025-04-15 06:14:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1318', TO_TIMESTAMP('2025-04-15 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH449');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1319', TO_TIMESTAMP('2025-04-15 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH450');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1320', TO_TIMESTAMP('2025-04-15 06:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1321', TO_TIMESTAMP('2025-04-15 08:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1322', TO_TIMESTAMP('2025-04-15 06:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1323', TO_TIMESTAMP('2025-04-15 07:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1324', TO_TIMESTAMP('2025-04-15 08:07:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1325', TO_TIMESTAMP('2025-04-15 07:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1326', TO_TIMESTAMP('2025-04-15 08:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1327', TO_TIMESTAMP('2025-04-15 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH451');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1328', TO_TIMESTAMP('2025-04-15 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH452');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1329', TO_TIMESTAMP('2025-04-16 06:16:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1330', TO_TIMESTAMP('2025-04-16 06:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1331', TO_TIMESTAMP('2025-04-16 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH454');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1332', TO_TIMESTAMP('2025-04-16 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH455');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1333', TO_TIMESTAMP('2025-04-16 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH456');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1334', TO_TIMESTAMP('2025-04-16 06:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1335', TO_TIMESTAMP('2025-04-16 06:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1336', TO_TIMESTAMP('2025-04-16 07:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1337', TO_TIMESTAMP('2025-04-16 09:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1338', TO_TIMESTAMP('2025-04-16 09:00:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1339', TO_TIMESTAMP('2025-04-16 08:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1340', TO_TIMESTAMP('2025-04-16 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH459');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1341', TO_TIMESTAMP('2025-04-16 07:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1342', TO_TIMESTAMP('2025-04-16 06:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1343', TO_TIMESTAMP('2025-04-16 07:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1344', TO_TIMESTAMP('2025-04-16 07:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1345', TO_TIMESTAMP('2025-04-16 06:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1346', TO_TIMESTAMP('2025-04-17 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH460');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1347', TO_TIMESTAMP('2025-04-17 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH461');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1348', TO_TIMESTAMP('2025-04-17 06:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1349', TO_TIMESTAMP('2025-04-17 07:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1350', TO_TIMESTAMP('2025-04-17 09:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1351', TO_TIMESTAMP('2025-04-17 09:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1352', TO_TIMESTAMP('2025-04-17 07:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1353', TO_TIMESTAMP('2025-04-17 08:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1354', TO_TIMESTAMP('2025-04-17 08:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1355', TO_TIMESTAMP('2025-04-17 06:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1356', TO_TIMESTAMP('2025-04-17 09:14:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1357', TO_TIMESTAMP('2025-04-17 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH463');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1358', TO_TIMESTAMP('2025-04-17 09:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1359', TO_TIMESTAMP('2025-04-17 07:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1360', TO_TIMESTAMP('2025-04-17 08:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1361', TO_TIMESTAMP('2025-04-17 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH465');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1362', TO_TIMESTAMP('2025-04-17 09:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1363', TO_TIMESTAMP('2025-04-17 09:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1364', TO_TIMESTAMP('2025-04-18 06:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1365', TO_TIMESTAMP('2025-04-18 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH466');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1366', TO_TIMESTAMP('2025-04-18 09:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1367', TO_TIMESTAMP('2025-04-18 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH467');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1368', TO_TIMESTAMP('2025-04-18 08:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1369', TO_TIMESTAMP('2025-04-18 09:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1370', TO_TIMESTAMP('2025-04-18 06:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1371', TO_TIMESTAMP('2025-04-18 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH468');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1372', TO_TIMESTAMP('2025-04-18 09:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1373', TO_TIMESTAMP('2025-04-18 08:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1374', TO_TIMESTAMP('2025-04-18 08:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1375', TO_TIMESTAMP('2025-04-18 08:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1376', TO_TIMESTAMP('2025-04-18 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH469');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1377', TO_TIMESTAMP('2025-04-18 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', 'SCH470');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1378', TO_TIMESTAMP('2025-04-18 07:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1379', TO_TIMESTAMP('2025-04-18 08:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1380', TO_TIMESTAMP('2025-04-18 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH472');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1381', TO_TIMESTAMP('2025-04-18 08:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1382', TO_TIMESTAMP('2025-04-19 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH474');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1383', TO_TIMESTAMP('2025-04-19 08:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1384', TO_TIMESTAMP('2025-04-19 09:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1385', TO_TIMESTAMP('2025-04-19 09:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1386', TO_TIMESTAMP('2025-04-19 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH476');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1387', TO_TIMESTAMP('2025-04-19 07:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1388', TO_TIMESTAMP('2025-04-19 09:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1389', TO_TIMESTAMP('2025-04-19 06:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1390', TO_TIMESTAMP('2025-04-19 07:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1391', TO_TIMESTAMP('2025-04-19 09:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1392', TO_TIMESTAMP('2025-04-19 07:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1393', TO_TIMESTAMP('2025-04-19 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH479');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1394', TO_TIMESTAMP('2025-04-19 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', 'SCH480');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1395', TO_TIMESTAMP('2025-04-19 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH481');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1396', TO_TIMESTAMP('2025-04-19 09:59:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1397', TO_TIMESTAMP('2025-04-19 09:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1398', TO_TIMESTAMP('2025-04-19 09:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1399', TO_TIMESTAMP('2025-04-20 06:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1400', TO_TIMESTAMP('2025-04-20 08:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1401', TO_TIMESTAMP('2025-04-20 07:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1402', TO_TIMESTAMP('2025-04-20 06:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1403', TO_TIMESTAMP('2025-04-20 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH482');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1404', TO_TIMESTAMP('2025-04-20 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1405', TO_TIMESTAMP('2025-04-20 09:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1406', TO_TIMESTAMP('2025-04-20 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH483');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1407', TO_TIMESTAMP('2025-04-20 06:16:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1408', TO_TIMESTAMP('2025-04-20 08:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1409', TO_TIMESTAMP('2025-04-20 06:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1410', TO_TIMESTAMP('2025-04-20 06:16:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1411', TO_TIMESTAMP('2025-04-20 06:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1412', TO_TIMESTAMP('2025-04-20 09:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1413', TO_TIMESTAMP('2025-04-20 08:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1414', TO_TIMESTAMP('2025-04-20 06:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1415', TO_TIMESTAMP('2025-04-20 08:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1416', TO_TIMESTAMP('2025-04-20 09:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1417', TO_TIMESTAMP('2025-04-20 07:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1418', TO_TIMESTAMP('2025-04-21 06:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1419', TO_TIMESTAMP('2025-04-21 09:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1420', TO_TIMESTAMP('2025-04-21 06:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1421', TO_TIMESTAMP('2025-04-21 08:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1422', TO_TIMESTAMP('2025-04-21 09:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1423', TO_TIMESTAMP('2025-04-21 07:16:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1424', TO_TIMESTAMP('2025-04-21 06:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1425', TO_TIMESTAMP('2025-04-21 09:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1426', TO_TIMESTAMP('2025-04-21 08:51:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1427', TO_TIMESTAMP('2025-04-21 06:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1428', TO_TIMESTAMP('2025-04-21 08:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1429', TO_TIMESTAMP('2025-04-21 08:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1430', TO_TIMESTAMP('2025-04-21 06:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1431', TO_TIMESTAMP('2025-04-21 06:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1432', TO_TIMESTAMP('2025-04-21 09:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1433', TO_TIMESTAMP('2025-04-21 09:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1434', TO_TIMESTAMP('2025-04-21 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH485');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1435', TO_TIMESTAMP('2025-04-21 07:49:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1436', TO_TIMESTAMP('2025-04-21 08:59:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1437', TO_TIMESTAMP('2025-04-21 08:51:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1438', TO_TIMESTAMP('2025-04-22 07:23:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1439', TO_TIMESTAMP('2025-04-22 06:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1440', TO_TIMESTAMP('2025-04-22 06:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1441', TO_TIMESTAMP('2025-04-22 09:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1442', TO_TIMESTAMP('2025-04-22 07:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1443', TO_TIMESTAMP('2025-04-22 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH487');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1444', TO_TIMESTAMP('2025-04-22 06:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1445', TO_TIMESTAMP('2025-04-22 09:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1446', TO_TIMESTAMP('2025-04-22 09:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1447', TO_TIMESTAMP('2025-04-22 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH488');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1448', TO_TIMESTAMP('2025-04-22 09:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1449', TO_TIMESTAMP('2025-04-22 08:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1450', TO_TIMESTAMP('2025-04-22 06:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1451', TO_TIMESTAMP('2025-04-22 07:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1452', TO_TIMESTAMP('2025-04-22 08:58:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1453', TO_TIMESTAMP('2025-04-22 06:16:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1454', TO_TIMESTAMP('2025-04-22 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH489');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1455', TO_TIMESTAMP('2025-04-22 06:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1456', TO_TIMESTAMP('2025-04-22 07:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1457', TO_TIMESTAMP('2025-04-23 07:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1458', TO_TIMESTAMP('2025-04-23 07:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1459', TO_TIMESTAMP('2025-04-23 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', 'SCH490');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1460', TO_TIMESTAMP('2025-04-23 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH491');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1461', TO_TIMESTAMP('2025-04-23 07:14:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1462', TO_TIMESTAMP('2025-04-23 09:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1463', TO_TIMESTAMP('2025-04-23 07:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1464', TO_TIMESTAMP('2025-04-23 09:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1465', TO_TIMESTAMP('2025-04-23 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH493');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1466', TO_TIMESTAMP('2025-04-23 06:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1467', TO_TIMESTAMP('2025-04-23 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH495');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1468', TO_TIMESTAMP('2025-04-23 07:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1469', TO_TIMESTAMP('2025-04-23 06:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1470', TO_TIMESTAMP('2025-04-23 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', 'SCH496');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1471', TO_TIMESTAMP('2025-04-23 08:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1472', TO_TIMESTAMP('2025-04-23 07:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1473', TO_TIMESTAMP('2025-04-23 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH498');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1474', TO_TIMESTAMP('2025-04-24 09:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1475', TO_TIMESTAMP('2025-04-24 07:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1476', TO_TIMESTAMP('2025-04-24 09:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1477', TO_TIMESTAMP('2025-04-24 06:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1478', TO_TIMESTAMP('2025-04-24 08:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1479', TO_TIMESTAMP('2025-04-24 08:53:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1480', TO_TIMESTAMP('2025-04-24 08:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1481', TO_TIMESTAMP('2025-04-24 07:30:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1482', TO_TIMESTAMP('2025-04-24 06:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1483', TO_TIMESTAMP('2025-04-24 08:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1484', TO_TIMESTAMP('2025-04-24 08:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1485', TO_TIMESTAMP('2025-04-24 07:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1486', TO_TIMESTAMP('2025-04-24 08:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1487', TO_TIMESTAMP('2025-04-24 09:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1488', TO_TIMESTAMP('2025-04-24 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', 'SCH500');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1489', TO_TIMESTAMP('2025-04-24 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH501');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1490', TO_TIMESTAMP('2025-04-24 08:07:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1491', TO_TIMESTAMP('2025-04-24 09:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1492', TO_TIMESTAMP('2025-04-25 07:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1493', TO_TIMESTAMP('2025-04-25 07:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1494', TO_TIMESTAMP('2025-04-25 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', 'SCH503');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1495', TO_TIMESTAMP('2025-04-25 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH504');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1496', TO_TIMESTAMP('2025-04-25 08:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1497', TO_TIMESTAMP('2025-04-25 07:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1498', TO_TIMESTAMP('2025-04-25 08:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1499', TO_TIMESTAMP('2025-04-25 09:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1500', TO_TIMESTAMP('2025-04-25 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH507');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1501', TO_TIMESTAMP('2025-04-25 09:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1502', TO_TIMESTAMP('2025-04-25 06:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1503', TO_TIMESTAMP('2025-04-25 08:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1504', TO_TIMESTAMP('2025-04-25 09:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1505', TO_TIMESTAMP('2025-04-25 09:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1506', TO_TIMESTAMP('2025-04-25 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH509');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1507', TO_TIMESTAMP('2025-04-25 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH510');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1508', TO_TIMESTAMP('2025-04-25 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH511');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1509', TO_TIMESTAMP('2025-04-26 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH512');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1510', TO_TIMESTAMP('2025-04-26 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH513');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1511', TO_TIMESTAMP('2025-04-26 08:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1512', TO_TIMESTAMP('2025-04-26 07:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1513', TO_TIMESTAMP('2025-04-26 07:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1514', TO_TIMESTAMP('2025-04-26 06:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1515', TO_TIMESTAMP('2025-04-26 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH514');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1516', TO_TIMESTAMP('2025-04-26 07:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1517', TO_TIMESTAMP('2025-04-26 09:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1518', TO_TIMESTAMP('2025-04-26 06:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1519', TO_TIMESTAMP('2025-04-26 06:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1520', TO_TIMESTAMP('2025-04-26 08:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1521', TO_TIMESTAMP('2025-04-26 06:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1522', TO_TIMESTAMP('2025-04-26 09:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1523', TO_TIMESTAMP('2025-04-26 06:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1524', TO_TIMESTAMP('2025-04-26 09:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1525', TO_TIMESTAMP('2025-04-26 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH515');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1526', TO_TIMESTAMP('2025-04-26 06:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1527', TO_TIMESTAMP('2025-04-26 08:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1528', TO_TIMESTAMP('2025-04-27 09:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1529', TO_TIMESTAMP('2025-04-27 08:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1530', TO_TIMESTAMP('2025-04-27 08:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1531', TO_TIMESTAMP('2025-04-27 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH517');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1532', TO_TIMESTAMP('2025-04-27 09:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1533', TO_TIMESTAMP('2025-04-27 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH518');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1534', TO_TIMESTAMP('2025-04-27 06:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1535', TO_TIMESTAMP('2025-04-27 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH520');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1536', TO_TIMESTAMP('2025-04-27 08:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1537', TO_TIMESTAMP('2025-04-27 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH521');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1538', TO_TIMESTAMP('2025-04-27 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH522');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1539', TO_TIMESTAMP('2025-04-27 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH523');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1540', TO_TIMESTAMP('2025-04-27 06:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1541', TO_TIMESTAMP('2025-04-27 09:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1542', TO_TIMESTAMP('2025-04-27 06:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1543', TO_TIMESTAMP('2025-04-27 07:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1544', TO_TIMESTAMP('2025-04-27 06:49:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1545', TO_TIMESTAMP('2025-04-27 07:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1546', TO_TIMESTAMP('2025-04-27 08:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1547', TO_TIMESTAMP('2025-04-28 06:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1548', TO_TIMESTAMP('2025-04-28 06:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1549', TO_TIMESTAMP('2025-04-28 07:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1550', TO_TIMESTAMP('2025-04-28 07:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1551', TO_TIMESTAMP('2025-04-28 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH524');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1552', TO_TIMESTAMP('2025-04-28 09:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1553', TO_TIMESTAMP('2025-04-28 09:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1554', TO_TIMESTAMP('2025-04-28 07:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1555', TO_TIMESTAMP('2025-04-28 06:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1556', TO_TIMESTAMP('2025-04-28 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1557', TO_TIMESTAMP('2025-04-28 09:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1558', TO_TIMESTAMP('2025-04-28 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH525');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1559', TO_TIMESTAMP('2025-04-28 09:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1560', TO_TIMESTAMP('2025-04-28 09:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1561', TO_TIMESTAMP('2025-04-28 07:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1562', TO_TIMESTAMP('2025-04-28 06:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1563', TO_TIMESTAMP('2025-04-28 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH526');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1564', TO_TIMESTAMP('2025-04-28 06:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1565', TO_TIMESTAMP('2025-04-28 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH527');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1566', TO_TIMESTAMP('2025-04-29 08:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1567', TO_TIMESTAMP('2025-04-29 06:14:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1568', TO_TIMESTAMP('2025-04-29 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', 'SCH529');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1569', TO_TIMESTAMP('2025-04-29 07:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1570', TO_TIMESTAMP('2025-04-29 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH530');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1571', TO_TIMESTAMP('2025-04-29 09:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1572', TO_TIMESTAMP('2025-04-29 06:51:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1573', TO_TIMESTAMP('2025-04-29 07:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1574', TO_TIMESTAMP('2025-04-29 06:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1575', TO_TIMESTAMP('2025-04-29 07:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1576', TO_TIMESTAMP('2025-04-29 07:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1577', TO_TIMESTAMP('2025-04-29 07:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1578', TO_TIMESTAMP('2025-04-29 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH531');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1579', TO_TIMESTAMP('2025-04-29 06:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1580', TO_TIMESTAMP('2025-04-29 07:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1581', TO_TIMESTAMP('2025-04-29 08:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1582', TO_TIMESTAMP('2025-04-29 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH532');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1583', TO_TIMESTAMP('2025-04-29 07:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1584', TO_TIMESTAMP('2025-04-29 08:00:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1585', TO_TIMESTAMP('2025-04-30 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH534');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1586', TO_TIMESTAMP('2025-04-30 09:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1587', TO_TIMESTAMP('2025-04-30 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', 'SCH535');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1588', TO_TIMESTAMP('2025-04-30 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH536');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1589', TO_TIMESTAMP('2025-04-30 07:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1590', TO_TIMESTAMP('2025-04-30 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH537');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1591', TO_TIMESTAMP('2025-04-30 09:23:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1592', TO_TIMESTAMP('2025-04-30 06:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1593', TO_TIMESTAMP('2025-04-30 09:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1594', TO_TIMESTAMP('2025-04-30 09:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1595', TO_TIMESTAMP('2025-04-30 07:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1596', TO_TIMESTAMP('2025-04-30 06:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1597', TO_TIMESTAMP('2025-04-30 08:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1598', TO_TIMESTAMP('2025-04-30 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', 'SCH540');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1599', TO_TIMESTAMP('2025-04-30 08:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1600', TO_TIMESTAMP('2025-04-30 07:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1601', TO_TIMESTAMP('2025-04-30 09:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1602', TO_TIMESTAMP('2025-04-30 08:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1603', TO_TIMESTAMP('2025-05-01 09:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1604', TO_TIMESTAMP('2025-05-01 06:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1605', TO_TIMESTAMP('2025-05-01 08:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1606', TO_TIMESTAMP('2025-05-01 08:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1607', TO_TIMESTAMP('2025-05-01 06:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1608', TO_TIMESTAMP('2025-05-01 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH541');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1609', TO_TIMESTAMP('2025-05-01 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH542');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1610', TO_TIMESTAMP('2025-05-01 06:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1611', TO_TIMESTAMP('2025-05-01 07:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1612', TO_TIMESTAMP('2025-05-01 07:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1613', TO_TIMESTAMP('2025-05-01 09:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1614', TO_TIMESTAMP('2025-05-01 07:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1615', TO_TIMESTAMP('2025-05-01 08:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1616', TO_TIMESTAMP('2025-05-01 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', 'SCH543');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1617', TO_TIMESTAMP('2025-05-01 07:07:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1618', TO_TIMESTAMP('2025-05-01 08:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1619', TO_TIMESTAMP('2025-05-01 08:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1620', TO_TIMESTAMP('2025-05-01 06:59:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1621', TO_TIMESTAMP('2025-05-01 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH544');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1622', TO_TIMESTAMP('2025-05-01 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH545');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1623', TO_TIMESTAMP('2025-05-02 08:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1624', TO_TIMESTAMP('2025-05-02 06:52:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1625', TO_TIMESTAMP('2025-05-02 07:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1626', TO_TIMESTAMP('2025-05-02 07:07:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1627', TO_TIMESTAMP('2025-05-02 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH547');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1628', TO_TIMESTAMP('2025-05-02 09:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1629', TO_TIMESTAMP('2025-05-02 06:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1630', TO_TIMESTAMP('2025-05-02 09:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1631', TO_TIMESTAMP('2025-05-02 06:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1632', TO_TIMESTAMP('2025-05-02 09:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1633', TO_TIMESTAMP('2025-05-02 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH548');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1634', TO_TIMESTAMP('2025-05-02 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH549');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1635', TO_TIMESTAMP('2025-05-02 06:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1636', TO_TIMESTAMP('2025-05-02 07:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1637', TO_TIMESTAMP('2025-05-02 08:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1638', TO_TIMESTAMP('2025-05-02 09:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1639', TO_TIMESTAMP('2025-05-02 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH550');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1640', TO_TIMESTAMP('2025-05-02 07:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1641', TO_TIMESTAMP('2025-05-02 06:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1642', TO_TIMESTAMP('2025-05-03 08:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1643', TO_TIMESTAMP('2025-05-03 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', 'SCH552');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1644', TO_TIMESTAMP('2025-05-03 09:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1645', TO_TIMESTAMP('2025-05-03 06:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1646', TO_TIMESTAMP('2025-05-03 09:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1647', TO_TIMESTAMP('2025-05-03 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH554');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1648', TO_TIMESTAMP('2025-05-03 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1649', TO_TIMESTAMP('2025-05-03 07:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1650', TO_TIMESTAMP('2025-05-03 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH556');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1651', TO_TIMESTAMP('2025-05-03 07:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1652', TO_TIMESTAMP('2025-05-03 07:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1653', TO_TIMESTAMP('2025-05-03 07:30:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1654', TO_TIMESTAMP('2025-05-03 08:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1655', TO_TIMESTAMP('2025-05-03 06:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1656', TO_TIMESTAMP('2025-05-03 09:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1657', TO_TIMESTAMP('2025-05-03 06:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1658', TO_TIMESTAMP('2025-05-04 08:14:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1659', TO_TIMESTAMP('2025-05-04 09:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1660', TO_TIMESTAMP('2025-05-04 07:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1661', TO_TIMESTAMP('2025-05-04 07:00:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1662', TO_TIMESTAMP('2025-05-04 07:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1663', TO_TIMESTAMP('2025-05-04 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH558');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1664', TO_TIMESTAMP('2025-05-04 07:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1665', TO_TIMESTAMP('2025-05-04 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH560');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1666', TO_TIMESTAMP('2025-05-04 09:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1667', TO_TIMESTAMP('2025-05-04 09:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1668', TO_TIMESTAMP('2025-05-04 09:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1669', TO_TIMESTAMP('2025-05-04 07:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1670', TO_TIMESTAMP('2025-05-04 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH562');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1671', TO_TIMESTAMP('2025-05-04 06:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1672', TO_TIMESTAMP('2025-05-04 07:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1673', TO_TIMESTAMP('2025-05-04 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH564');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1674', TO_TIMESTAMP('2025-05-04 06:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1675', TO_TIMESTAMP('2025-05-05 07:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1676', TO_TIMESTAMP('2025-05-05 07:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1677', TO_TIMESTAMP('2025-05-05 06:14:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1678', TO_TIMESTAMP('2025-05-05 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH566');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1679', TO_TIMESTAMP('2025-05-05 07:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1680', TO_TIMESTAMP('2025-05-05 08:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1681', TO_TIMESTAMP('2025-05-05 06:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1682', TO_TIMESTAMP('2025-05-05 08:16:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1683', TO_TIMESTAMP('2025-05-05 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH567');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1684', TO_TIMESTAMP('2025-05-05 06:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1685', TO_TIMESTAMP('2025-05-05 07:58:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1686', TO_TIMESTAMP('2025-05-05 07:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1687', TO_TIMESTAMP('2025-05-05 07:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1688', TO_TIMESTAMP('2025-05-05 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH568');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1689', TO_TIMESTAMP('2025-05-05 08:07:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1690', TO_TIMESTAMP('2025-05-05 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH569');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1691', TO_TIMESTAMP('2025-05-05 06:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1692', TO_TIMESTAMP('2025-05-05 09:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1693', TO_TIMESTAMP('2025-05-06 06:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1694', TO_TIMESTAMP('2025-05-06 07:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1695', TO_TIMESTAMP('2025-05-06 06:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1696', TO_TIMESTAMP('2025-05-06 06:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1697', TO_TIMESTAMP('2025-05-06 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH571');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1698', TO_TIMESTAMP('2025-05-06 06:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1699', TO_TIMESTAMP('2025-05-06 09:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1700', TO_TIMESTAMP('2025-05-06 09:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1701', TO_TIMESTAMP('2025-05-06 08:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1702', TO_TIMESTAMP('2025-05-06 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH572');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1703', TO_TIMESTAMP('2025-05-06 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH573');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1704', TO_TIMESTAMP('2025-05-06 07:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1705', TO_TIMESTAMP('2025-05-06 09:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1706', TO_TIMESTAMP('2025-05-06 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', 'SCH574');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1707', TO_TIMESTAMP('2025-05-06 06:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1708', TO_TIMESTAMP('2025-05-06 09:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1709', TO_TIMESTAMP('2025-05-06 07:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1710', TO_TIMESTAMP('2025-05-06 07:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1711', TO_TIMESTAMP('2025-05-06 06:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1712', TO_TIMESTAMP('2025-05-06 08:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1713', TO_TIMESTAMP('2025-05-07 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH575');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1714', TO_TIMESTAMP('2025-05-07 06:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1715', TO_TIMESTAMP('2025-05-07 07:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1716', TO_TIMESTAMP('2025-05-07 08:51:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1717', TO_TIMESTAMP('2025-05-07 09:51:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1718', TO_TIMESTAMP('2025-05-07 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH576');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1719', TO_TIMESTAMP('2025-05-07 08:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1720', TO_TIMESTAMP('2025-05-07 08:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1721', TO_TIMESTAMP('2025-05-07 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH578');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1722', TO_TIMESTAMP('2025-05-07 09:07:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1723', TO_TIMESTAMP('2025-05-07 09:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1724', TO_TIMESTAMP('2025-05-07 07:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1725', TO_TIMESTAMP('2025-05-07 08:58:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1726', TO_TIMESTAMP('2025-05-07 09:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1727', TO_TIMESTAMP('2025-05-07 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1728', TO_TIMESTAMP('2025-05-07 08:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1729', TO_TIMESTAMP('2025-05-07 08:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1730', TO_TIMESTAMP('2025-05-08 08:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1731', TO_TIMESTAMP('2025-05-08 08:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1732', TO_TIMESTAMP('2025-05-08 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', 'SCH581');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1733', TO_TIMESTAMP('2025-05-08 08:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1734', TO_TIMESTAMP('2025-05-08 06:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1735', TO_TIMESTAMP('2025-05-08 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH583');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1736', TO_TIMESTAMP('2025-05-08 09:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1737', TO_TIMESTAMP('2025-05-08 09:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1738', TO_TIMESTAMP('2025-05-08 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH585');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1739', TO_TIMESTAMP('2025-05-08 08:16:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1740', TO_TIMESTAMP('2025-05-08 06:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1741', TO_TIMESTAMP('2025-05-08 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH587');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1742', TO_TIMESTAMP('2025-05-08 08:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1743', TO_TIMESTAMP('2025-05-08 09:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1744', TO_TIMESTAMP('2025-05-08 09:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1745', TO_TIMESTAMP('2025-05-08 07:53:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1746', TO_TIMESTAMP('2025-05-08 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH588');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1747', TO_TIMESTAMP('2025-05-09 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH589');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1748', TO_TIMESTAMP('2025-05-09 08:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1749', TO_TIMESTAMP('2025-05-09 07:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1750', TO_TIMESTAMP('2025-05-09 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH590');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1751', TO_TIMESTAMP('2025-05-09 06:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1752', TO_TIMESTAMP('2025-05-09 09:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1753', TO_TIMESTAMP('2025-05-09 09:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1754', TO_TIMESTAMP('2025-05-09 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH593');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1755', TO_TIMESTAMP('2025-05-09 09:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1756', TO_TIMESTAMP('2025-05-09 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH594');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1757', TO_TIMESTAMP('2025-05-09 07:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1758', TO_TIMESTAMP('2025-05-09 09:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1759', TO_TIMESTAMP('2025-05-09 08:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1760', TO_TIMESTAMP('2025-05-09 07:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1761', TO_TIMESTAMP('2025-05-09 07:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1762', TO_TIMESTAMP('2025-05-09 09:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1763', TO_TIMESTAMP('2025-05-09 09:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1764', TO_TIMESTAMP('2025-05-09 06:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1765', TO_TIMESTAMP('2025-05-10 07:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1766', TO_TIMESTAMP('2025-05-10 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH595');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1767', TO_TIMESTAMP('2025-05-10 09:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1768', TO_TIMESTAMP('2025-05-10 09:53:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1769', TO_TIMESTAMP('2025-05-10 08:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1770', TO_TIMESTAMP('2025-05-10 08:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1771', TO_TIMESTAMP('2025-05-10 08:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1772', TO_TIMESTAMP('2025-05-10 06:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1773', TO_TIMESTAMP('2025-05-10 06:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1774', TO_TIMESTAMP('2025-05-10 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH598');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1775', TO_TIMESTAMP('2025-05-10 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH599');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1776', TO_TIMESTAMP('2025-05-10 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', 'SCH600');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1777', TO_TIMESTAMP('2025-05-10 09:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1778', TO_TIMESTAMP('2025-05-10 06:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1779', TO_TIMESTAMP('2025-05-10 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH602');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1780', TO_TIMESTAMP('2025-05-10 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH603');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1781', TO_TIMESTAMP('2025-05-11 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH605');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1782', TO_TIMESTAMP('2025-05-11 09:23:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1783', TO_TIMESTAMP('2025-05-11 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', 'SCH606');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1784', TO_TIMESTAMP('2025-05-11 09:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1785', TO_TIMESTAMP('2025-05-11 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH607');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1786', TO_TIMESTAMP('2025-05-11 06:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1787', TO_TIMESTAMP('2025-05-11 09:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1788', TO_TIMESTAMP('2025-05-11 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH608');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1789', TO_TIMESTAMP('2025-05-11 06:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1790', TO_TIMESTAMP('2025-05-11 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH609');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1791', TO_TIMESTAMP('2025-05-11 08:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1792', TO_TIMESTAMP('2025-05-11 07:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1793', TO_TIMESTAMP('2025-05-11 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH610');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1794', TO_TIMESTAMP('2025-05-11 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', 'SCH611');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1795', TO_TIMESTAMP('2025-05-11 07:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1796', TO_TIMESTAMP('2025-05-11 09:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1797', TO_TIMESTAMP('2025-05-11 06:58:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1798', TO_TIMESTAMP('2025-05-11 09:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1799', TO_TIMESTAMP('2025-05-11 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH612');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1800', TO_TIMESTAMP('2025-05-11 07:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1801', TO_TIMESTAMP('2025-05-12 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH613');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1802', TO_TIMESTAMP('2025-05-12 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH614');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1803', TO_TIMESTAMP('2025-05-12 06:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1804', TO_TIMESTAMP('2025-05-12 06:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1805', TO_TIMESTAMP('2025-05-12 07:59:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1806', TO_TIMESTAMP('2025-05-12 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH615');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1807', TO_TIMESTAMP('2025-05-12 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH616');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1808', TO_TIMESTAMP('2025-05-12 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH617');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1809', TO_TIMESTAMP('2025-05-12 06:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1810', TO_TIMESTAMP('2025-05-12 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH618');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1811', TO_TIMESTAMP('2025-05-12 08:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1812', TO_TIMESTAMP('2025-05-12 07:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1813', TO_TIMESTAMP('2025-05-12 08:30:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1814', TO_TIMESTAMP('2025-05-12 09:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1815', TO_TIMESTAMP('2025-05-12 06:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1816', TO_TIMESTAMP('2025-05-12 07:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1817', TO_TIMESTAMP('2025-05-12 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH620');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1818', TO_TIMESTAMP('2025-05-12 06:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1819', TO_TIMESTAMP('2025-05-13 09:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1820', TO_TIMESTAMP('2025-05-13 06:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1821', TO_TIMESTAMP('2025-05-13 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', 'SCH622');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1822', TO_TIMESTAMP('2025-05-13 09:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1823', TO_TIMESTAMP('2025-05-13 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH623');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1824', TO_TIMESTAMP('2025-05-13 06:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1825', TO_TIMESTAMP('2025-05-13 06:51:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1826', TO_TIMESTAMP('2025-05-13 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH625');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1827', TO_TIMESTAMP('2025-05-13 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH626');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1828', TO_TIMESTAMP('2025-05-13 07:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1829', TO_TIMESTAMP('2025-05-13 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH627');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1830', TO_TIMESTAMP('2025-05-13 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH628');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1831', TO_TIMESTAMP('2025-05-13 06:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1832', TO_TIMESTAMP('2025-05-13 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH629');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1833', TO_TIMESTAMP('2025-05-13 08:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1834', TO_TIMESTAMP('2025-05-13 06:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1835', TO_TIMESTAMP('2025-05-13 07:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1836', TO_TIMESTAMP('2025-05-14 09:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1837', TO_TIMESTAMP('2025-05-14 06:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1838', TO_TIMESTAMP('2025-05-14 07:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1839', TO_TIMESTAMP('2025-05-14 07:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1840', TO_TIMESTAMP('2025-05-14 07:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1841', TO_TIMESTAMP('2025-05-14 09:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1842', TO_TIMESTAMP('2025-05-14 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH632');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1843', TO_TIMESTAMP('2025-05-14 07:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1844', TO_TIMESTAMP('2025-05-14 06:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1845', TO_TIMESTAMP('2025-05-14 08:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1846', TO_TIMESTAMP('2025-05-14 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH633');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1847', TO_TIMESTAMP('2025-05-14 06:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1848', TO_TIMESTAMP('2025-05-14 08:52:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1849', TO_TIMESTAMP('2025-05-14 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH635');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1850', TO_TIMESTAMP('2025-05-14 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH637');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1851', TO_TIMESTAMP('2025-05-14 06:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1852', TO_TIMESTAMP('2025-05-14 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH639');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1853', TO_TIMESTAMP('2025-05-15 07:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1854', TO_TIMESTAMP('2025-05-15 06:30:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1855', TO_TIMESTAMP('2025-05-15 06:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1856', TO_TIMESTAMP('2025-05-15 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH640');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1857', TO_TIMESTAMP('2025-05-15 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH641');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1858', TO_TIMESTAMP('2025-05-15 07:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1859', TO_TIMESTAMP('2025-05-15 09:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1860', TO_TIMESTAMP('2025-05-15 07:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1861', TO_TIMESTAMP('2025-05-15 09:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1862', TO_TIMESTAMP('2025-05-15 06:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1863', TO_TIMESTAMP('2025-05-15 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', 'SCH645');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1864', TO_TIMESTAMP('2025-05-15 08:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1865', TO_TIMESTAMP('2025-05-15 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH647');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1866', TO_TIMESTAMP('2025-05-15 09:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1867', TO_TIMESTAMP('2025-05-15 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH648');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1868', TO_TIMESTAMP('2025-05-15 07:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1869', TO_TIMESTAMP('2025-05-16 08:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1870', TO_TIMESTAMP('2025-05-16 09:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1871', TO_TIMESTAMP('2025-05-16 07:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1872', TO_TIMESTAMP('2025-05-16 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH649');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1873', TO_TIMESTAMP('2025-05-16 09:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1874', TO_TIMESTAMP('2025-05-16 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH650');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1875', TO_TIMESTAMP('2025-05-16 09:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1876', TO_TIMESTAMP('2025-05-16 09:59:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1877', TO_TIMESTAMP('2025-05-16 09:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1878', TO_TIMESTAMP('2025-05-16 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH651');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1879', TO_TIMESTAMP('2025-05-16 06:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1880', TO_TIMESTAMP('2025-05-16 08:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1881', TO_TIMESTAMP('2025-05-16 09:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1882', TO_TIMESTAMP('2025-05-16 09:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1883', TO_TIMESTAMP('2025-05-16 08:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1884', TO_TIMESTAMP('2025-05-16 07:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1885', TO_TIMESTAMP('2025-05-16 08:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1886', TO_TIMESTAMP('2025-05-16 08:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1887', TO_TIMESTAMP('2025-05-17 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH654');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1888', TO_TIMESTAMP('2025-05-17 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH655');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1889', TO_TIMESTAMP('2025-05-17 06:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1890', TO_TIMESTAMP('2025-05-17 06:07:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1891', TO_TIMESTAMP('2025-05-17 08:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1892', TO_TIMESTAMP('2025-05-17 07:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1893', TO_TIMESTAMP('2025-05-17 07:53:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1894', TO_TIMESTAMP('2025-05-17 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH657');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1895', TO_TIMESTAMP('2025-05-17 07:51:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1896', TO_TIMESTAMP('2025-05-17 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH658');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1897', TO_TIMESTAMP('2025-05-17 08:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1898', TO_TIMESTAMP('2025-05-17 07:14:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1899', TO_TIMESTAMP('2025-05-17 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', 'SCH661');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1900', TO_TIMESTAMP('2025-05-17 09:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1901', TO_TIMESTAMP('2025-05-17 08:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1902', TO_TIMESTAMP('2025-05-17 07:59:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1903', TO_TIMESTAMP('2025-05-17 06:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1904', TO_TIMESTAMP('2025-05-18 07:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1905', TO_TIMESTAMP('2025-05-18 06:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1906', TO_TIMESTAMP('2025-05-18 06:51:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1907', TO_TIMESTAMP('2025-05-18 08:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1908', TO_TIMESTAMP('2025-05-18 06:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1909', TO_TIMESTAMP('2025-05-18 09:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1910', TO_TIMESTAMP('2025-05-18 06:49:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1911', TO_TIMESTAMP('2025-05-18 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH663');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1912', TO_TIMESTAMP('2025-05-18 09:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1913', TO_TIMESTAMP('2025-05-18 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH664');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1914', TO_TIMESTAMP('2025-05-18 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH665');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1915', TO_TIMESTAMP('2025-05-18 06:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1916', TO_TIMESTAMP('2025-05-18 09:51:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1917', TO_TIMESTAMP('2025-05-18 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH666');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1918', TO_TIMESTAMP('2025-05-18 08:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1919', TO_TIMESTAMP('2025-05-18 08:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1920', TO_TIMESTAMP('2025-05-18 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH667');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1921', TO_TIMESTAMP('2025-05-18 06:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1922', TO_TIMESTAMP('2025-05-18 07:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1923', TO_TIMESTAMP('2025-05-19 09:58:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1924', TO_TIMESTAMP('2025-05-19 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH668');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1925', TO_TIMESTAMP('2025-05-19 06:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1926', TO_TIMESTAMP('2025-05-19 08:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1927', TO_TIMESTAMP('2025-05-19 06:58:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1928', TO_TIMESTAMP('2025-05-19 09:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1929', TO_TIMESTAMP('2025-05-19 06:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1930', TO_TIMESTAMP('2025-05-19 08:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1931', TO_TIMESTAMP('2025-05-19 08:53:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1932', TO_TIMESTAMP('2025-05-19 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH671');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1933', TO_TIMESTAMP('2025-05-19 06:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1934', TO_TIMESTAMP('2025-05-19 06:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1935', TO_TIMESTAMP('2025-05-19 07:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1936', TO_TIMESTAMP('2025-05-19 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', 'SCH672');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1937', TO_TIMESTAMP('2025-05-19 09:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1938', TO_TIMESTAMP('2025-05-19 07:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1939', TO_TIMESTAMP('2025-05-19 09:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1940', TO_TIMESTAMP('2025-05-20 09:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1941', TO_TIMESTAMP('2025-05-20 09:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1942', TO_TIMESTAMP('2025-05-20 08:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1943', TO_TIMESTAMP('2025-05-20 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH674');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1944', TO_TIMESTAMP('2025-05-20 09:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1945', TO_TIMESTAMP('2025-05-20 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH676');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1946', TO_TIMESTAMP('2025-05-20 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH677');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1947', TO_TIMESTAMP('2025-05-20 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH678');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1948', TO_TIMESTAMP('2025-05-20 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH680');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1949', TO_TIMESTAMP('2025-05-20 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH681');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1950', TO_TIMESTAMP('2025-05-20 09:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1951', TO_TIMESTAMP('2025-05-20 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', 'SCH682');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1952', TO_TIMESTAMP('2025-05-20 06:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1953', TO_TIMESTAMP('2025-05-20 08:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1954', TO_TIMESTAMP('2025-05-20 09:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1955', TO_TIMESTAMP('2025-05-20 06:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1956', TO_TIMESTAMP('2025-05-20 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH683');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1957', TO_TIMESTAMP('2025-05-20 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH684');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1958', TO_TIMESTAMP('2025-05-21 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH686');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1959', TO_TIMESTAMP('2025-05-21 07:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1960', TO_TIMESTAMP('2025-05-21 08:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1961', TO_TIMESTAMP('2025-05-21 07:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1962', TO_TIMESTAMP('2025-05-21 08:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1963', TO_TIMESTAMP('2025-05-21 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH687');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1964', TO_TIMESTAMP('2025-05-21 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH688');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1965', TO_TIMESTAMP('2025-05-21 07:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1966', TO_TIMESTAMP('2025-05-21 07:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1967', TO_TIMESTAMP('2025-05-21 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH690');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1968', TO_TIMESTAMP('2025-05-21 07:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1969', TO_TIMESTAMP('2025-05-21 06:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1970', TO_TIMESTAMP('2025-05-21 08:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1971', TO_TIMESTAMP('2025-05-21 07:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1972', TO_TIMESTAMP('2025-05-21 09:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1973', TO_TIMESTAMP('2025-05-21 07:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1974', TO_TIMESTAMP('2025-05-21 09:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1975', TO_TIMESTAMP('2025-05-22 08:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1976', TO_TIMESTAMP('2025-05-22 07:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1977', TO_TIMESTAMP('2025-05-22 09:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1978', TO_TIMESTAMP('2025-05-22 07:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1979', TO_TIMESTAMP('2025-05-22 09:49:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1980', TO_TIMESTAMP('2025-05-22 09:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1981', TO_TIMESTAMP('2025-05-22 08:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1982', TO_TIMESTAMP('2025-05-22 07:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1983', TO_TIMESTAMP('2025-05-22 07:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1984', TO_TIMESTAMP('2025-05-22 07:58:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1985', TO_TIMESTAMP('2025-05-22 09:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1986', TO_TIMESTAMP('2025-05-22 06:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1987', TO_TIMESTAMP('2025-05-22 08:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1988', TO_TIMESTAMP('2025-05-22 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH693');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1989', TO_TIMESTAMP('2025-05-22 06:53:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1990', TO_TIMESTAMP('2025-05-22 09:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1991', TO_TIMESTAMP('2025-05-22 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH694');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1992', TO_TIMESTAMP('2025-05-22 07:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1993', TO_TIMESTAMP('2025-05-22 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH695');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1994', TO_TIMESTAMP('2025-05-23 06:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1995', TO_TIMESTAMP('2025-05-23 07:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1996', TO_TIMESTAMP('2025-05-23 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', 'SCH696');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1997', TO_TIMESTAMP('2025-05-23 08:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1998', TO_TIMESTAMP('2025-05-23 06:59:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A1999', TO_TIMESTAMP('2025-05-23 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH697');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2000', TO_TIMESTAMP('2025-05-23 09:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2001', TO_TIMESTAMP('2025-05-23 06:30:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2002', TO_TIMESTAMP('2025-05-23 06:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2003', TO_TIMESTAMP('2025-05-23 06:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2004', TO_TIMESTAMP('2025-05-23 06:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2005', TO_TIMESTAMP('2025-05-23 06:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2006', TO_TIMESTAMP('2025-05-23 09:49:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2007', TO_TIMESTAMP('2025-05-23 07:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2008', TO_TIMESTAMP('2025-05-23 06:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2009', TO_TIMESTAMP('2025-05-23 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH699');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2010', TO_TIMESTAMP('2025-05-23 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH700');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2011', TO_TIMESTAMP('2025-05-23 07:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2012', TO_TIMESTAMP('2025-05-24 09:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2013', TO_TIMESTAMP('2025-05-24 07:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2014', TO_TIMESTAMP('2025-05-24 06:07:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2015', TO_TIMESTAMP('2025-05-24 09:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2016', TO_TIMESTAMP('2025-05-24 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH702');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2017', TO_TIMESTAMP('2025-05-24 07:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2018', TO_TIMESTAMP('2025-05-24 08:53:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2019', TO_TIMESTAMP('2025-05-24 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH703');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2020', TO_TIMESTAMP('2025-05-24 09:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2021', TO_TIMESTAMP('2025-05-24 07:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2022', TO_TIMESTAMP('2025-05-24 06:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2023', TO_TIMESTAMP('2025-05-24 09:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2024', TO_TIMESTAMP('2025-05-24 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH704');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2025', TO_TIMESTAMP('2025-05-24 06:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2026', TO_TIMESTAMP('2025-05-24 08:49:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2027', TO_TIMESTAMP('2025-05-24 07:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2028', TO_TIMESTAMP('2025-05-24 09:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2029', TO_TIMESTAMP('2025-05-24 07:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2030', TO_TIMESTAMP('2025-05-24 09:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2031', TO_TIMESTAMP('2025-05-24 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH705');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2032', TO_TIMESTAMP('2025-05-25 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH706');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2033', TO_TIMESTAMP('2025-05-25 07:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2034', TO_TIMESTAMP('2025-05-25 06:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2035', TO_TIMESTAMP('2025-05-25 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH709');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2036', TO_TIMESTAMP('2025-05-25 07:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2037', TO_TIMESTAMP('2025-05-25 07:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2038', TO_TIMESTAMP('2025-05-25 07:07:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2039', TO_TIMESTAMP('2025-05-25 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2040', TO_TIMESTAMP('2025-05-25 06:16:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2041', TO_TIMESTAMP('2025-05-25 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH711');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2042', TO_TIMESTAMP('2025-05-25 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', 'SCH712');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2043', TO_TIMESTAMP('2025-05-25 06:07:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2044', TO_TIMESTAMP('2025-05-25 09:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2045', TO_TIMESTAMP('2025-05-25 08:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2046', TO_TIMESTAMP('2025-05-25 08:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2047', TO_TIMESTAMP('2025-05-25 09:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2048', TO_TIMESTAMP('2025-05-26 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH714');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2049', TO_TIMESTAMP('2025-05-26 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH715');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2050', TO_TIMESTAMP('2025-05-26 07:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2051', TO_TIMESTAMP('2025-05-26 08:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2052', TO_TIMESTAMP('2025-05-26 07:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2053', TO_TIMESTAMP('2025-05-26 06:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2054', TO_TIMESTAMP('2025-05-26 08:59:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2055', TO_TIMESTAMP('2025-05-26 07:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2056', TO_TIMESTAMP('2025-05-26 08:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2057', TO_TIMESTAMP('2025-05-26 06:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2058', TO_TIMESTAMP('2025-05-26 06:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2059', TO_TIMESTAMP('2025-05-26 06:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2060', TO_TIMESTAMP('2025-05-26 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH718');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2061', TO_TIMESTAMP('2025-05-26 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', 'SCH719');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2062', TO_TIMESTAMP('2025-05-26 09:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2063', TO_TIMESTAMP('2025-05-26 09:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2064', TO_TIMESTAMP('2025-05-26 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH720');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2065', TO_TIMESTAMP('2025-05-26 07:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2066', TO_TIMESTAMP('2025-05-27 07:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2067', TO_TIMESTAMP('2025-05-27 08:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2068', TO_TIMESTAMP('2025-05-27 06:00:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2069', TO_TIMESTAMP('2025-05-27 06:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2070', TO_TIMESTAMP('2025-05-27 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH723');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2071', TO_TIMESTAMP('2025-05-27 07:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2072', TO_TIMESTAMP('2025-05-27 06:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2073', TO_TIMESTAMP('2025-05-27 06:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2074', TO_TIMESTAMP('2025-05-27 09:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2075', TO_TIMESTAMP('2025-05-27 06:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2076', TO_TIMESTAMP('2025-05-27 08:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2077', TO_TIMESTAMP('2025-05-27 08:53:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2078', TO_TIMESTAMP('2025-05-27 06:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2079', TO_TIMESTAMP('2025-05-27 08:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2080', TO_TIMESTAMP('2025-05-27 06:30:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2081', TO_TIMESTAMP('2025-05-28 06:00:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2082', TO_TIMESTAMP('2025-05-28 08:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2083', TO_TIMESTAMP('2025-05-28 06:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2084', TO_TIMESTAMP('2025-05-28 09:52:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2085', TO_TIMESTAMP('2025-05-28 07:49:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2086', TO_TIMESTAMP('2025-05-28 08:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2087', TO_TIMESTAMP('2025-05-28 07:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2088', TO_TIMESTAMP('2025-05-28 09:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2089', TO_TIMESTAMP('2025-05-28 08:14:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2090', TO_TIMESTAMP('2025-05-28 09:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2091', TO_TIMESTAMP('2025-05-28 08:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2092', TO_TIMESTAMP('2025-05-28 09:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2093', TO_TIMESTAMP('2025-05-28 09:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2094', TO_TIMESTAMP('2025-05-28 06:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2095', TO_TIMESTAMP('2025-05-28 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH730');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2096', TO_TIMESTAMP('2025-05-28 07:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2097', TO_TIMESTAMP('2025-05-28 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH731');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2098', TO_TIMESTAMP('2025-05-29 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH732');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2099', TO_TIMESTAMP('2025-05-29 07:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2100', TO_TIMESTAMP('2025-05-29 06:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2101', TO_TIMESTAMP('2025-05-29 09:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2102', TO_TIMESTAMP('2025-05-29 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH733');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2103', TO_TIMESTAMP('2025-05-29 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH734');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2104', TO_TIMESTAMP('2025-05-29 07:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2105', TO_TIMESTAMP('2025-05-29 07:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2106', TO_TIMESTAMP('2025-05-29 08:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2107', TO_TIMESTAMP('2025-05-29 08:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2108', TO_TIMESTAMP('2025-05-29 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH735');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2109', TO_TIMESTAMP('2025-05-29 07:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2110', TO_TIMESTAMP('2025-05-29 08:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2111', TO_TIMESTAMP('2025-05-29 09:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2112', TO_TIMESTAMP('2025-05-29 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH736');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2113', TO_TIMESTAMP('2025-05-29 09:59:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2114', TO_TIMESTAMP('2025-05-29 06:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2115', TO_TIMESTAMP('2025-05-29 09:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2116', TO_TIMESTAMP('2025-05-29 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH737');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2117', TO_TIMESTAMP('2025-05-29 09:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2118', TO_TIMESTAMP('2025-05-30 06:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2119', TO_TIMESTAMP('2025-05-30 09:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2120', TO_TIMESTAMP('2025-05-30 06:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2121', TO_TIMESTAMP('2025-05-30 06:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2122', TO_TIMESTAMP('2025-05-30 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH738');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2123', TO_TIMESTAMP('2025-05-30 06:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2124', TO_TIMESTAMP('2025-05-30 09:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2125', TO_TIMESTAMP('2025-05-30 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH739');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2126', TO_TIMESTAMP('2025-05-30 07:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2127', TO_TIMESTAMP('2025-05-30 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH740');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2128', TO_TIMESTAMP('2025-05-30 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH741');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2129', TO_TIMESTAMP('2025-05-30 09:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2130', TO_TIMESTAMP('2025-05-30 09:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2131', TO_TIMESTAMP('2025-05-30 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH745');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2132', TO_TIMESTAMP('2025-05-30 08:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2133', TO_TIMESTAMP('2025-05-30 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH746');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2134', TO_TIMESTAMP('2025-05-30 09:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2135', TO_TIMESTAMP('2025-05-31 07:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2136', TO_TIMESTAMP('2025-05-31 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH747');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2137', TO_TIMESTAMP('2025-05-31 08:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2138', TO_TIMESTAMP('2025-05-31 09:49:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2139', TO_TIMESTAMP('2025-05-31 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH748');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2140', TO_TIMESTAMP('2025-05-31 09:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2141', TO_TIMESTAMP('2025-05-31 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH749');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2142', TO_TIMESTAMP('2025-05-31 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH750');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2143', TO_TIMESTAMP('2025-05-31 09:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2144', TO_TIMESTAMP('2025-05-31 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH751');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2145', TO_TIMESTAMP('2025-05-31 06:59:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2146', TO_TIMESTAMP('2025-05-31 08:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2147', TO_TIMESTAMP('2025-05-31 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH752');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2148', TO_TIMESTAMP('2025-05-31 06:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2149', TO_TIMESTAMP('2025-05-31 06:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2150', TO_TIMESTAMP('2025-05-31 07:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2151', TO_TIMESTAMP('2025-05-31 07:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2152', TO_TIMESTAMP('2025-05-31 09:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2153', TO_TIMESTAMP('2025-06-01 07:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2154', TO_TIMESTAMP('2025-06-01 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH755');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2155', TO_TIMESTAMP('2025-06-01 06:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2156', TO_TIMESTAMP('2025-06-01 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH756');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2157', TO_TIMESTAMP('2025-06-01 08:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2158', TO_TIMESTAMP('2025-06-01 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH757');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2159', TO_TIMESTAMP('2025-06-01 08:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2160', TO_TIMESTAMP('2025-06-01 08:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2161', TO_TIMESTAMP('2025-06-01 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH758');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2162', TO_TIMESTAMP('2025-06-01 06:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2163', TO_TIMESTAMP('2025-06-01 08:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2164', TO_TIMESTAMP('2025-06-01 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH760');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2165', TO_TIMESTAMP('2025-06-01 08:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2166', TO_TIMESTAMP('2025-06-01 06:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2167', TO_TIMESTAMP('2025-06-01 08:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2168', TO_TIMESTAMP('2025-06-01 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH762');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2169', TO_TIMESTAMP('2025-06-01 06:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2170', TO_TIMESTAMP('2025-06-01 08:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2171', TO_TIMESTAMP('2025-06-02 06:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2172', TO_TIMESTAMP('2025-06-02 08:30:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2173', TO_TIMESTAMP('2025-06-02 06:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2174', TO_TIMESTAMP('2025-06-02 07:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2175', TO_TIMESTAMP('2025-06-02 09:00:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2176', TO_TIMESTAMP('2025-06-02 09:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2177', TO_TIMESTAMP('2025-06-02 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH764');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2178', TO_TIMESTAMP('2025-06-02 07:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2179', TO_TIMESTAMP('2025-06-02 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH765');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2180', TO_TIMESTAMP('2025-06-02 06:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2181', TO_TIMESTAMP('2025-06-02 07:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2182', TO_TIMESTAMP('2025-06-02 07:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2183', TO_TIMESTAMP('2025-06-02 09:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2184', TO_TIMESTAMP('2025-06-02 09:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2185', TO_TIMESTAMP('2025-06-02 06:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2186', TO_TIMESTAMP('2025-06-02 09:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2187', TO_TIMESTAMP('2025-06-02 09:16:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2188', TO_TIMESTAMP('2025-06-02 06:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2189', TO_TIMESTAMP('2025-06-03 09:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2190', TO_TIMESTAMP('2025-06-03 09:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2191', TO_TIMESTAMP('2025-06-03 08:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2192', TO_TIMESTAMP('2025-06-03 06:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2193', TO_TIMESTAMP('2025-06-03 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH768');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2194', TO_TIMESTAMP('2025-06-03 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH769');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2195', TO_TIMESTAMP('2025-06-03 09:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2196', TO_TIMESTAMP('2025-06-03 08:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2197', TO_TIMESTAMP('2025-06-03 09:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2198', TO_TIMESTAMP('2025-06-03 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', 'SCH773');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2199', TO_TIMESTAMP('2025-06-03 07:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2200', TO_TIMESTAMP('2025-06-03 07:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2201', TO_TIMESTAMP('2025-06-03 09:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2202', TO_TIMESTAMP('2025-06-03 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH774');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2203', TO_TIMESTAMP('2025-06-03 06:14:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2204', TO_TIMESTAMP('2025-06-03 09:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2205', TO_TIMESTAMP('2025-06-04 06:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2206', TO_TIMESTAMP('2025-06-04 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH775');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2207', TO_TIMESTAMP('2025-06-04 08:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2208', TO_TIMESTAMP('2025-06-04 09:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2209', TO_TIMESTAMP('2025-06-04 09:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2210', TO_TIMESTAMP('2025-06-04 06:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2211', TO_TIMESTAMP('2025-06-04 06:53:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2212', TO_TIMESTAMP('2025-06-04 07:23:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2213', TO_TIMESTAMP('2025-06-04 08:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2214', TO_TIMESTAMP('2025-06-04 09:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2215', TO_TIMESTAMP('2025-06-04 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH776');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2216', TO_TIMESTAMP('2025-06-04 09:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2217', TO_TIMESTAMP('2025-06-04 08:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2218', TO_TIMESTAMP('2025-06-04 09:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2219', TO_TIMESTAMP('2025-06-04 07:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2220', TO_TIMESTAMP('2025-06-04 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', 'SCH777');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2221', TO_TIMESTAMP('2025-06-04 08:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2222', TO_TIMESTAMP('2025-06-04 08:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2223', TO_TIMESTAMP('2025-06-04 08:14:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2224', TO_TIMESTAMP('2025-06-04 09:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2225', TO_TIMESTAMP('2025-06-05 08:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2226', TO_TIMESTAMP('2025-06-05 09:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2227', TO_TIMESTAMP('2025-06-05 08:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2228', TO_TIMESTAMP('2025-06-05 06:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2229', TO_TIMESTAMP('2025-06-05 07:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2230', TO_TIMESTAMP('2025-06-05 09:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2231', TO_TIMESTAMP('2025-06-05 06:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2232', TO_TIMESTAMP('2025-06-05 06:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2233', TO_TIMESTAMP('2025-06-05 09:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2234', TO_TIMESTAMP('2025-06-05 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH779');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2235', TO_TIMESTAMP('2025-06-05 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH780');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2236', TO_TIMESTAMP('2025-06-05 08:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2237', TO_TIMESTAMP('2025-06-05 07:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2238', TO_TIMESTAMP('2025-06-05 09:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2239', TO_TIMESTAMP('2025-06-05 09:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2240', TO_TIMESTAMP('2025-06-05 06:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2241', TO_TIMESTAMP('2025-06-05 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH781');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2242', TO_TIMESTAMP('2025-06-05 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH782');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2243', TO_TIMESTAMP('2025-06-05 07:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2244', TO_TIMESTAMP('2025-06-06 07:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2245', TO_TIMESTAMP('2025-06-06 07:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2246', TO_TIMESTAMP('2025-06-06 08:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2247', TO_TIMESTAMP('2025-06-06 08:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2248', TO_TIMESTAMP('2025-06-06 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH783');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2249', TO_TIMESTAMP('2025-06-06 07:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2250', TO_TIMESTAMP('2025-06-06 06:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2251', TO_TIMESTAMP('2025-06-06 06:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2252', TO_TIMESTAMP('2025-06-06 07:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2253', TO_TIMESTAMP('2025-06-06 07:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2254', TO_TIMESTAMP('2025-06-06 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH784');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2255', TO_TIMESTAMP('2025-06-06 09:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2256', TO_TIMESTAMP('2025-06-06 07:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2257', TO_TIMESTAMP('2025-06-06 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH786');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2258', TO_TIMESTAMP('2025-06-06 07:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2259', TO_TIMESTAMP('2025-06-06 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2260', TO_TIMESTAMP('2025-06-06 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH787');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2261', TO_TIMESTAMP('2025-06-06 08:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2262', TO_TIMESTAMP('2025-06-06 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH788');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2263', TO_TIMESTAMP('2025-06-07 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH789');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2264', TO_TIMESTAMP('2025-06-07 08:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2265', TO_TIMESTAMP('2025-06-07 06:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2266', TO_TIMESTAMP('2025-06-07 08:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2267', TO_TIMESTAMP('2025-06-07 08:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2268', TO_TIMESTAMP('2025-06-07 09:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2269', TO_TIMESTAMP('2025-06-07 08:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2270', TO_TIMESTAMP('2025-06-07 06:50:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2271', TO_TIMESTAMP('2025-06-07 06:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2272', TO_TIMESTAMP('2025-06-07 08:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2273', TO_TIMESTAMP('2025-06-07 07:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2274', TO_TIMESTAMP('2025-06-07 07:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2275', TO_TIMESTAMP('2025-06-07 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH792');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2276', TO_TIMESTAMP('2025-06-07 09:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2277', TO_TIMESTAMP('2025-06-07 07:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2278', TO_TIMESTAMP('2025-06-07 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH793');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2279', TO_TIMESTAMP('2025-06-07 08:00:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2280', TO_TIMESTAMP('2025-06-07 07:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2281', TO_TIMESTAMP('2025-06-08 06:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2282', TO_TIMESTAMP('2025-06-08 06:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2283', TO_TIMESTAMP('2025-06-08 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', 'SCH794');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2284', TO_TIMESTAMP('2025-06-08 08:23:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2285', TO_TIMESTAMP('2025-06-08 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH795');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2286', TO_TIMESTAMP('2025-06-08 06:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2287', TO_TIMESTAMP('2025-06-08 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2288', TO_TIMESTAMP('2025-06-08 08:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2289', TO_TIMESTAMP('2025-06-08 06:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2290', TO_TIMESTAMP('2025-06-08 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH796');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2291', TO_TIMESTAMP('2025-06-08 08:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2292', TO_TIMESTAMP('2025-06-08 09:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2293', TO_TIMESTAMP('2025-06-08 09:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2294', TO_TIMESTAMP('2025-06-08 07:59:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2295', TO_TIMESTAMP('2025-06-08 07:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2296', TO_TIMESTAMP('2025-06-08 09:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2297', TO_TIMESTAMP('2025-06-08 07:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2298', TO_TIMESTAMP('2025-06-08 09:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2299', TO_TIMESTAMP('2025-06-08 07:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2300', TO_TIMESTAMP('2025-06-09 06:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2301', TO_TIMESTAMP('2025-06-09 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH798');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2302', TO_TIMESTAMP('2025-06-09 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', 'SCH799');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2303', TO_TIMESTAMP('2025-06-09 08:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2304', TO_TIMESTAMP('2025-06-09 06:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2305', TO_TIMESTAMP('2025-06-09 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH800');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2306', TO_TIMESTAMP('2025-06-09 09:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2307', TO_TIMESTAMP('2025-06-09 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH802');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2308', TO_TIMESTAMP('2025-06-09 06:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2309', TO_TIMESTAMP('2025-06-09 07:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2310', TO_TIMESTAMP('2025-06-09 06:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2311', TO_TIMESTAMP('2025-06-09 06:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2312', TO_TIMESTAMP('2025-06-09 07:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2313', TO_TIMESTAMP('2025-06-09 07:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2314', TO_TIMESTAMP('2025-06-09 07:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2315', TO_TIMESTAMP('2025-06-09 06:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2316', TO_TIMESTAMP('2025-06-09 07:51:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2317', TO_TIMESTAMP('2025-06-09 08:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2318', TO_TIMESTAMP('2025-06-09 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH803');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2319', TO_TIMESTAMP('2025-06-10 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH804');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2320', TO_TIMESTAMP('2025-06-10 06:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2321', TO_TIMESTAMP('2025-06-10 07:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2322', TO_TIMESTAMP('2025-06-10 06:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2323', TO_TIMESTAMP('2025-06-10 07:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2324', TO_TIMESTAMP('2025-06-10 09:30:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2325', TO_TIMESTAMP('2025-06-10 08:23:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2326', TO_TIMESTAMP('2025-06-10 08:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2327', TO_TIMESTAMP('2025-06-10 09:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2328', TO_TIMESTAMP('2025-06-10 08:52:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2329', TO_TIMESTAMP('2025-06-10 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH806');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2330', TO_TIMESTAMP('2025-06-10 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH807');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2331', TO_TIMESTAMP('2025-06-10 09:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2332', TO_TIMESTAMP('2025-06-10 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH808');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2333', TO_TIMESTAMP('2025-06-10 07:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2334', TO_TIMESTAMP('2025-06-10 07:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2335', TO_TIMESTAMP('2025-06-10 08:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2336', TO_TIMESTAMP('2025-06-10 09:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2337', TO_TIMESTAMP('2025-06-11 06:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2338', TO_TIMESTAMP('2025-06-11 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH810');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2339', TO_TIMESTAMP('2025-06-11 09:53:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2340', TO_TIMESTAMP('2025-06-11 07:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2341', TO_TIMESTAMP('2025-06-11 07:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2342', TO_TIMESTAMP('2025-06-11 06:00:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2343', TO_TIMESTAMP('2025-06-11 07:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2344', TO_TIMESTAMP('2025-06-11 08:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2345', TO_TIMESTAMP('2025-06-11 06:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2346', TO_TIMESTAMP('2025-06-11 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH812');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2347', TO_TIMESTAMP('2025-06-11 08:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2348', TO_TIMESTAMP('2025-06-11 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH815');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2349', TO_TIMESTAMP('2025-06-11 06:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2350', TO_TIMESTAMP('2025-06-11 06:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2351', TO_TIMESTAMP('2025-06-11 06:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2352', TO_TIMESTAMP('2025-06-11 09:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2353', TO_TIMESTAMP('2025-06-11 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2354', TO_TIMESTAMP('2025-06-12 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH816');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2355', TO_TIMESTAMP('2025-06-12 06:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2356', TO_TIMESTAMP('2025-06-12 06:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2357', TO_TIMESTAMP('2025-06-12 07:30:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2358', TO_TIMESTAMP('2025-06-12 09:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2359', TO_TIMESTAMP('2025-06-12 09:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2360', TO_TIMESTAMP('2025-06-12 08:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2361', TO_TIMESTAMP('2025-06-12 08:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2362', TO_TIMESTAMP('2025-06-12 07:49:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2363', TO_TIMESTAMP('2025-06-12 06:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2364', TO_TIMESTAMP('2025-06-12 08:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2365', TO_TIMESTAMP('2025-06-12 07:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2366', TO_TIMESTAMP('2025-06-12 06:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2367', TO_TIMESTAMP('2025-06-12 08:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2368', TO_TIMESTAMP('2025-06-12 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH821');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2369', TO_TIMESTAMP('2025-06-12 08:00:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2370', TO_TIMESTAMP('2025-06-13 09:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2371', TO_TIMESTAMP('2025-06-13 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH822');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2372', TO_TIMESTAMP('2025-06-13 08:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2373', TO_TIMESTAMP('2025-06-13 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH823');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2374', TO_TIMESTAMP('2025-06-13 09:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2375', TO_TIMESTAMP('2025-06-13 09:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2376', TO_TIMESTAMP('2025-06-13 06:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2377', TO_TIMESTAMP('2025-06-13 07:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2378', TO_TIMESTAMP('2025-06-13 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH825');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2379', TO_TIMESTAMP('2025-06-13 08:14:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2380', TO_TIMESTAMP('2025-06-13 07:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2381', TO_TIMESTAMP('2025-06-13 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH826');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2382', TO_TIMESTAMP('2025-06-13 09:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2383', TO_TIMESTAMP('2025-06-13 06:51:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2384', TO_TIMESTAMP('2025-06-13 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', 'SCH827');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2385', TO_TIMESTAMP('2025-06-13 08:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2386', TO_TIMESTAMP('2025-06-13 07:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2387', TO_TIMESTAMP('2025-06-13 07:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2388', TO_TIMESTAMP('2025-06-14 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH829');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2389', TO_TIMESTAMP('2025-06-14 08:52:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2390', TO_TIMESTAMP('2025-06-14 07:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2391', TO_TIMESTAMP('2025-06-14 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH830');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2392', TO_TIMESTAMP('2025-06-14 07:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2393', TO_TIMESTAMP('2025-06-14 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH832');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2394', TO_TIMESTAMP('2025-06-14 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2395', TO_TIMESTAMP('2025-06-14 08:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2396', TO_TIMESTAMP('2025-06-14 06:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2397', TO_TIMESTAMP('2025-06-14 09:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2398', TO_TIMESTAMP('2025-06-14 06:58:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2399', TO_TIMESTAMP('2025-06-14 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', 'SCH834');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2400', TO_TIMESTAMP('2025-06-14 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2401', TO_TIMESTAMP('2025-06-14 06:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2402', TO_TIMESTAMP('2025-06-14 09:23:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2403', TO_TIMESTAMP('2025-06-14 07:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2404', TO_TIMESTAMP('2025-06-14 06:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2405', TO_TIMESTAMP('2025-06-14 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH835');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2406', TO_TIMESTAMP('2025-06-15 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH837');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2407', TO_TIMESTAMP('2025-06-15 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2408', TO_TIMESTAMP('2025-06-15 07:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2409', TO_TIMESTAMP('2025-06-15 08:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2410', TO_TIMESTAMP('2025-06-15 09:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2411', TO_TIMESTAMP('2025-06-15 06:30:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2412', TO_TIMESTAMP('2025-06-15 06:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2413', TO_TIMESTAMP('2025-06-15 07:58:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2414', TO_TIMESTAMP('2025-06-15 06:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2415', TO_TIMESTAMP('2025-06-15 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH838');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2416', TO_TIMESTAMP('2025-06-15 09:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2417', TO_TIMESTAMP('2025-06-15 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2418', TO_TIMESTAMP('2025-06-15 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH840');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2419', TO_TIMESTAMP('2025-06-15 08:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2420', TO_TIMESTAMP('2025-06-15 07:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2421', TO_TIMESTAMP('2025-06-15 07:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2422', TO_TIMESTAMP('2025-06-15 09:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2423', TO_TIMESTAMP('2025-06-16 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH842');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2424', TO_TIMESTAMP('2025-06-16 07:49:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2425', TO_TIMESTAMP('2025-06-16 09:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2426', TO_TIMESTAMP('2025-06-16 06:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2427', TO_TIMESTAMP('2025-06-16 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH843');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2428', TO_TIMESTAMP('2025-06-16 08:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2429', TO_TIMESTAMP('2025-06-16 08:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2430', TO_TIMESTAMP('2025-06-16 07:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2431', TO_TIMESTAMP('2025-06-16 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH844');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2432', TO_TIMESTAMP('2025-06-16 09:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2433', TO_TIMESTAMP('2025-06-16 08:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2434', TO_TIMESTAMP('2025-06-16 09:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2435', TO_TIMESTAMP('2025-06-16 06:12:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2436', TO_TIMESTAMP('2025-06-16 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', 'SCH845');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2437', TO_TIMESTAMP('2025-06-16 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH846');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2438', TO_TIMESTAMP('2025-06-16 07:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2439', TO_TIMESTAMP('2025-06-16 07:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2440', TO_TIMESTAMP('2025-06-16 07:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2441', TO_TIMESTAMP('2025-06-16 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH847');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2442', TO_TIMESTAMP('2025-06-16 08:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2443', TO_TIMESTAMP('2025-06-17 08:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2444', TO_TIMESTAMP('2025-06-17 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH848');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2445', TO_TIMESTAMP('2025-06-17 08:51:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2446', TO_TIMESTAMP('2025-06-17 08:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2447', TO_TIMESTAMP('2025-06-17 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH851');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2448', TO_TIMESTAMP('2025-06-17 09:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2449', TO_TIMESTAMP('2025-06-17 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH852');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2450', TO_TIMESTAMP('2025-06-17 08:07:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2451', TO_TIMESTAMP('2025-06-17 08:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2452', TO_TIMESTAMP('2025-06-17 09:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2453', TO_TIMESTAMP('2025-06-17 06:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2454', TO_TIMESTAMP('2025-06-17 06:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2455', TO_TIMESTAMP('2025-06-17 06:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2456', TO_TIMESTAMP('2025-06-17 08:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2457', TO_TIMESTAMP('2025-06-17 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH853');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2458', TO_TIMESTAMP('2025-06-17 09:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2459', TO_TIMESTAMP('2025-06-17 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH854');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2460', TO_TIMESTAMP('2025-06-17 06:07:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2461', TO_TIMESTAMP('2025-06-18 08:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2462', TO_TIMESTAMP('2025-06-18 08:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2463', TO_TIMESTAMP('2025-06-18 06:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2464', TO_TIMESTAMP('2025-06-18 07:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2465', TO_TIMESTAMP('2025-06-18 06:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2466', TO_TIMESTAMP('2025-06-18 07:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2467', TO_TIMESTAMP('2025-06-18 06:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2468', TO_TIMESTAMP('2025-06-18 06:54:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2469', TO_TIMESTAMP('2025-06-18 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH856');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2470', TO_TIMESTAMP('2025-06-18 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH857');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2471', TO_TIMESTAMP('2025-06-18 07:23:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2472', TO_TIMESTAMP('2025-06-18 07:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2473', TO_TIMESTAMP('2025-06-18 08:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2474', TO_TIMESTAMP('2025-06-18 09:32:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2475', TO_TIMESTAMP('2025-06-18 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', 'SCH858');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2476', TO_TIMESTAMP('2025-06-18 08:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2477', TO_TIMESTAMP('2025-06-18 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH860');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2478', TO_TIMESTAMP('2025-06-19 07:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2479', TO_TIMESTAMP('2025-06-19 09:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2480', TO_TIMESTAMP('2025-06-19 07:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2481', TO_TIMESTAMP('2025-06-19 06:31:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2482', TO_TIMESTAMP('2025-06-19 08:23:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2483', TO_TIMESTAMP('2025-06-19 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH862');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2484', TO_TIMESTAMP('2025-06-19 07:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2485', TO_TIMESTAMP('2025-06-19 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH863');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2486', TO_TIMESTAMP('2025-06-19 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH864');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2487', TO_TIMESTAMP('2025-06-19 07:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2488', TO_TIMESTAMP('2025-06-19 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH866');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2489', TO_TIMESTAMP('2025-06-19 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', 'SCH867');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2490', TO_TIMESTAMP('2025-06-19 08:23:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2491', TO_TIMESTAMP('2025-06-19 08:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2492', TO_TIMESTAMP('2025-06-19 08:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2493', TO_TIMESTAMP('2025-06-19 09:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2494', TO_TIMESTAMP('2025-06-19 09:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2495', TO_TIMESTAMP('2025-06-19 06:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2496', TO_TIMESTAMP('2025-06-19 09:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2497', TO_TIMESTAMP('2025-06-20 06:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2498', TO_TIMESTAMP('2025-06-20 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH868');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2499', TO_TIMESTAMP('2025-06-20 08:59:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2500', TO_TIMESTAMP('2025-06-20 09:16:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2501', TO_TIMESTAMP('2025-06-20 08:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2502', TO_TIMESTAMP('2025-06-20 09:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2503', TO_TIMESTAMP('2025-06-20 08:49:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2504', TO_TIMESTAMP('2025-06-20 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH870');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2505', TO_TIMESTAMP('2025-06-20 09:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2506', TO_TIMESTAMP('2025-06-20 09:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2507', TO_TIMESTAMP('2025-06-20 09:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2508', TO_TIMESTAMP('2025-06-20 07:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2509', TO_TIMESTAMP('2025-06-20 09:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2510', TO_TIMESTAMP('2025-06-20 06:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2511', TO_TIMESTAMP('2025-06-20 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', 'SCH871');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2512', TO_TIMESTAMP('2025-06-20 08:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2513', TO_TIMESTAMP('2025-06-20 09:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2514', TO_TIMESTAMP('2025-06-20 08:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2515', TO_TIMESTAMP('2025-06-20 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH872');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2516', TO_TIMESTAMP('2025-06-21 07:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2517', TO_TIMESTAMP('2025-06-21 06:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2518', TO_TIMESTAMP('2025-06-21 09:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2519', TO_TIMESTAMP('2025-06-21 09:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2520', TO_TIMESTAMP('2025-06-21 06:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2521', TO_TIMESTAMP('2025-06-21 09:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2522', TO_TIMESTAMP('2025-06-21 07:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2523', TO_TIMESTAMP('2025-06-21 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH874');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2524', TO_TIMESTAMP('2025-06-21 07:00:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2525', TO_TIMESTAMP('2025-06-21 06:20:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2526', TO_TIMESTAMP('2025-06-21 06:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2527', TO_TIMESTAMP('2025-06-21 08:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2528', TO_TIMESTAMP('2025-06-21 07:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2529', TO_TIMESTAMP('2025-06-21 06:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2530', TO_TIMESTAMP('2025-06-21 07:36:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2531', TO_TIMESTAMP('2025-06-21 08:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2532', TO_TIMESTAMP('2025-06-21 07:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2533', TO_TIMESTAMP('2025-06-21 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH876');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2534', TO_TIMESTAMP('2025-06-22 09:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2535', TO_TIMESTAMP('2025-06-22 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH879');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2536', TO_TIMESTAMP('2025-06-22 06:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2537', TO_TIMESTAMP('2025-06-22 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH882');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2538', TO_TIMESTAMP('2025-06-22 07:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2539', TO_TIMESTAMP('2025-06-22 09:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2540', TO_TIMESTAMP('2025-06-22 06:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2541', TO_TIMESTAMP('2025-06-22 06:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2542', TO_TIMESTAMP('2025-06-22 06:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2543', TO_TIMESTAMP('2025-06-22 06:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2544', TO_TIMESTAMP('2025-06-22 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', 'SCH883');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2545', TO_TIMESTAMP('2025-06-22 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', 'SCH884');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2546', TO_TIMESTAMP('2025-06-22 07:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2547', TO_TIMESTAMP('2025-06-22 07:19:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2548', TO_TIMESTAMP('2025-06-22 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH885');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2549', TO_TIMESTAMP('2025-06-22 06:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2550', TO_TIMESTAMP('2025-06-23 09:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2551', TO_TIMESTAMP('2025-06-23 09:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2552', TO_TIMESTAMP('2025-06-23 08:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2553', TO_TIMESTAMP('2025-06-23 09:52:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2554', TO_TIMESTAMP('2025-06-23 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH886');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2555', TO_TIMESTAMP('2025-06-23 08:14:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2556', TO_TIMESTAMP('2025-06-23 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH888');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2557', TO_TIMESTAMP('2025-06-23 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH889');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2558', TO_TIMESTAMP('2025-06-23 09:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2559', TO_TIMESTAMP('2025-06-23 08:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2560', TO_TIMESTAMP('2025-06-23 06:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2561', TO_TIMESTAMP('2025-06-23 08:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2562', TO_TIMESTAMP('2025-06-23 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', 'SCH890');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2563', TO_TIMESTAMP('2025-06-23 07:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2564', TO_TIMESTAMP('2025-06-23 08:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2565', TO_TIMESTAMP('2025-06-23 09:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2566', TO_TIMESTAMP('2025-06-23 06:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2567', TO_TIMESTAMP('2025-06-23 07:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2568', TO_TIMESTAMP('2025-06-23 09:00:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2569', TO_TIMESTAMP('2025-06-24 09:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2570', TO_TIMESTAMP('2025-06-24 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH891');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2571', TO_TIMESTAMP('2025-06-24 07:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2572', TO_TIMESTAMP('2025-06-24 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', 'SCH892');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2573', TO_TIMESTAMP('2025-06-24 06:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2574', TO_TIMESTAMP('2025-06-24 09:30:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2575', TO_TIMESTAMP('2025-06-24 09:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2576', TO_TIMESTAMP('2025-06-24 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH893');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2577', TO_TIMESTAMP('2025-06-24 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH894');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2578', TO_TIMESTAMP('2025-06-24 07:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2579', TO_TIMESTAMP('2025-06-24 09:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2580', TO_TIMESTAMP('2025-06-24 09:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2581', TO_TIMESTAMP('2025-06-24 06:52:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2582', TO_TIMESTAMP('2025-06-24 07:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2583', TO_TIMESTAMP('2025-06-24 08:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2584', TO_TIMESTAMP('2025-06-24 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2585', TO_TIMESTAMP('2025-06-24 08:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2586', TO_TIMESTAMP('2025-06-24 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH896');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2587', TO_TIMESTAMP('2025-06-24 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', 'SCH897');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2588', TO_TIMESTAMP('2025-06-25 09:53:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2589', TO_TIMESTAMP('2025-06-25 09:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2590', TO_TIMESTAMP('2025-06-25 08:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2591', TO_TIMESTAMP('2025-06-25 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH899');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2592', TO_TIMESTAMP('2025-06-25 06:10:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2593', TO_TIMESTAMP('2025-06-25 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH900');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2594', TO_TIMESTAMP('2025-06-25 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH901');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2595', TO_TIMESTAMP('2025-06-25 07:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2596', TO_TIMESTAMP('2025-06-25 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH902');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2597', TO_TIMESTAMP('2025-06-25 07:52:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2598', TO_TIMESTAMP('2025-06-25 08:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2599', TO_TIMESTAMP('2025-06-25 09:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2600', TO_TIMESTAMP('2025-06-25 08:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2601', TO_TIMESTAMP('2025-06-25 09:26:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2602', TO_TIMESTAMP('2025-06-25 06:38:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2603', TO_TIMESTAMP('2025-06-25 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH903');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2604', TO_TIMESTAMP('2025-06-25 08:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2605', TO_TIMESTAMP('2025-06-25 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH904');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2606', TO_TIMESTAMP('2025-06-25 08:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2607', TO_TIMESTAMP('2025-06-26 08:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2608', TO_TIMESTAMP('2025-06-26 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', 'SCH905');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2609', TO_TIMESTAMP('2025-06-26 08:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2610', TO_TIMESTAMP('2025-06-26 07:09:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2611', TO_TIMESTAMP('2025-06-26 07:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2612', TO_TIMESTAMP('2025-06-26 08:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2613', TO_TIMESTAMP('2025-06-26 08:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2614', TO_TIMESTAMP('2025-06-26 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', 'SCH906');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2615', TO_TIMESTAMP('2025-06-26 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', 'SCH907');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2616', TO_TIMESTAMP('2025-06-26 07:00:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2617', TO_TIMESTAMP('2025-06-26 09:23:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2618', TO_TIMESTAMP('2025-06-26 09:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2619', TO_TIMESTAMP('2025-06-26 08:03:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2620', TO_TIMESTAMP('2025-06-26 06:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2621', TO_TIMESTAMP('2025-06-26 08:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2622', TO_TIMESTAMP('2025-06-26 08:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2623', TO_TIMESTAMP('2025-06-26 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', 'SCH909');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2624', TO_TIMESTAMP('2025-06-26 08:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2625', TO_TIMESTAMP('2025-06-26 08:51:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2626', TO_TIMESTAMP('2025-06-27 07:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2627', TO_TIMESTAMP('2025-06-27 09:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2628', TO_TIMESTAMP('2025-06-27 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', 'SCH910');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2629', TO_TIMESTAMP('2025-06-27 07:00:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2630', TO_TIMESTAMP('2025-06-27 08:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2631', TO_TIMESTAMP('2025-06-27 08:28:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2632', TO_TIMESTAMP('2025-06-27 09:40:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2633', TO_TIMESTAMP('2025-06-27 08:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2634', TO_TIMESTAMP('2025-06-27 08:49:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2635', TO_TIMESTAMP('2025-06-27 08:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2636', TO_TIMESTAMP('2025-06-27 06:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2637', TO_TIMESTAMP('2025-06-27 07:39:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2638', TO_TIMESTAMP('2025-06-27 09:15:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2639', TO_TIMESTAMP('2025-06-27 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', 'SCH914');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2640', TO_TIMESTAMP('2025-06-27 09:29:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2641', TO_TIMESTAMP('2025-06-27 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', 'SCH915');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2642', TO_TIMESTAMP('2025-06-27 09:47:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2643', TO_TIMESTAMP('2025-06-28 17:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', 'SCH916');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2644', TO_TIMESTAMP('2025-06-28 08:16:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2645', TO_TIMESTAMP('2025-06-28 09:11:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2646', TO_TIMESTAMP('2025-06-28 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH918');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2647', TO_TIMESTAMP('2025-06-28 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', 'SCH919');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2648', TO_TIMESTAMP('2025-06-28 07:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2649', TO_TIMESTAMP('2025-06-28 06:16:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2650', TO_TIMESTAMP('2025-06-28 07:06:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2651', TO_TIMESTAMP('2025-06-28 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', 'SCH920');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2652', TO_TIMESTAMP('2025-06-28 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', 'SCH921');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2653', TO_TIMESTAMP('2025-06-28 09:37:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2654', TO_TIMESTAMP('2025-06-28 08:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2655', TO_TIMESTAMP('2025-06-28 08:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', 'SCH922');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2656', TO_TIMESTAMP('2025-06-28 08:41:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2657', TO_TIMESTAMP('2025-06-28 08:08:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2658', TO_TIMESTAMP('2025-06-28 06:18:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2659', TO_TIMESTAMP('2025-06-28 06:07:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2660', TO_TIMESTAMP('2025-06-29 09:52:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2661', TO_TIMESTAMP('2025-06-29 07:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2662', TO_TIMESTAMP('2025-06-29 08:25:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB008', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2663', TO_TIMESTAMP('2025-06-29 09:58:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2664', TO_TIMESTAMP('2025-06-29 06:14:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2665', TO_TIMESTAMP('2025-06-29 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', 'SCH926');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2666', TO_TIMESTAMP('2025-06-29 08:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB013', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2667', TO_TIMESTAMP('2025-06-29 09:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2668', TO_TIMESTAMP('2025-06-29 06:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2669', TO_TIMESTAMP('2025-06-29 06:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2670', TO_TIMESTAMP('2025-06-29 08:21:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2671', TO_TIMESTAMP('2025-06-29 06:56:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2672', TO_TIMESTAMP('2025-06-29 08:02:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2673', TO_TIMESTAMP('2025-06-29 09:43:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2674', TO_TIMESTAMP('2025-06-29 07:27:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2675', TO_TIMESTAMP('2025-06-29 08:52:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2676', TO_TIMESTAMP('2025-06-29 07:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2677', TO_TIMESTAMP('2025-06-29 07:35:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2678', TO_TIMESTAMP('2025-06-29 06:22:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2679', TO_TIMESTAMP('2025-06-30 06:57:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB006', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2680', TO_TIMESTAMP('2025-06-30 07:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB007', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2681', TO_TIMESTAMP('2025-06-30 09:13:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB009', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2682', TO_TIMESTAMP('2025-06-30 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB010', 'SCH928');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2683', TO_TIMESTAMP('2025-06-30 06:46:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB011', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2684', TO_TIMESTAMP('2025-06-30 06:33:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB012', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2685', TO_TIMESTAMP('2025-06-30 06:44:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB014', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2686', TO_TIMESTAMP('2025-06-30 09:24:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB015', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2687', TO_TIMESTAMP('2025-06-30 06:17:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB016', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2688', TO_TIMESTAMP('2025-06-30 06:05:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB017', 'SCH930');
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2689', TO_TIMESTAMP('2025-06-30 07:45:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB018', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2690', TO_TIMESTAMP('2025-06-30 08:55:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB019', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2691', TO_TIMESTAMP('2025-06-30 06:34:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB020', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2692', TO_TIMESTAMP('2025-06-30 06:04:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB021', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2693', TO_TIMESTAMP('2025-06-30 08:01:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB022', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2694', TO_TIMESTAMP('2025-06-30 08:42:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB023', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2695', TO_TIMESTAMP('2025-06-30 09:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB024', NULL);
+INSERT INTO ATTENDANCE (attendance_id, attendance_date, MEMBER_member_id, SCHEDULE_sched_id)
+VALUES ('A2696', TO_TIMESTAMP('2025-06-30 07:48:00', 'YYYY-MM-DD HH24:MI:SS'), 'MB025', NULL);
